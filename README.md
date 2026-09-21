@@ -1,5 +1,10 @@
 # 11501_CI001
 
+## Course Information
+- **Course ID**: 11501_CI001
+- **Course Name**: C++ Programming Laboratory (I)
+- **Instructor**: [Yu-Feng Huang](yfhuang@saturn.yzu.edu.tw)
+
 ## About Me
 - **Student ID**:1121534
 - **Student Name**:程靖軒
