@@ -9,7 +9,7 @@
 This repository stores assignments, projects, and documentation for the CI001 course.
 
 ## GitHub Pages Site
-Visit my personal website: [https://<username>.github.io/](https://<username>.github.io/)
+Visit my personal website: (https://william1108093.github.io/11501_CI001/)
 
 ## Files/Folders Organization
 - **Assignments**: Folders named by assignment number containing the respective source code and files.
